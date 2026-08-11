@@ -5,7 +5,7 @@ import { createUserSchema } from "../validation/schema";
 import { ErrorResponse } from "../../../core";
 import { formatError } from "../../../helpers/formatError";
 import { userService } from "../services/user.service";
-import { usersQueryRepository } from "../repositories/usersQuery.repository";
+import { usersQueryRepository } from "../applications/usersQuery.repository";
 
 export async function createUserHandler(
   req: Request<{}, {}, CreateUserDTO, {}>,

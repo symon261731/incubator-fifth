@@ -1,6 +1,6 @@
 import { CreatePostDTO, UpdatePostDTO } from "../types/dto";
 import { Post, PostWithMongoId } from "../types";
-import { postRepository } from "../posts.repository";
+import { postRepository } from "../repositories/posts.repository";
 import { PaginationParams } from "../../../core";
 import { blogsQueryRepository } from "../../blogs/repositories/blogsQuery.repository";
 

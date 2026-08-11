@@ -1,4 +1,4 @@
-import { userRepository } from "../repositories/users.repository";
+import { userRepository } from "../applications/users.repository";
 import { UserWithId } from "../types";
 import { CreateUserDTO } from "../types/input";
 

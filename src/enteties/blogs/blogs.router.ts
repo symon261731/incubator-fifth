@@ -1,6 +1,6 @@
 import { Router } from "express";
 import { paginationParamsMiddleware } from "../../core/middlewares/paginationParams.middleware";
-import { authMiddleware } from "../../auth/middlewares";
+import { authMiddleware } from "../../features/auth/middlewares";
 import { getBlogsHandler } from "./handlers/getBlogs.handler";
 import { getBlogByIdHandler } from "./handlers/getBlogById.handler";
 import { deleteBlogByIdHandler } from "./handlers/deleteBlog.handler";

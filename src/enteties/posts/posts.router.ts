@@ -1,5 +1,5 @@
 import { Router } from "express";
-import { authMiddleware } from "../../auth/middlewares";
+import { authMiddleware } from "../../features/auth/middlewares";
 import { getPostsHandler } from "./handlers/getPosts.handler";
 import { getPostByIdHandler } from "./handlers/getPostById.handler";
 import { deletePostHandler } from "./handlers/deletePost.handler";

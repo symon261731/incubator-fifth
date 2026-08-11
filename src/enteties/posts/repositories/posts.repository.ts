@@ -1,8 +1,8 @@
-import { Post, PostWithMongoId } from "./types";
-import { UpdatePostDTO } from "./types/dto";
-import { postsCollection } from "../../db/collections";
+import { Post, PostWithMongoId } from "../types";
+import { UpdatePostDTO } from "../types/dto";
+import { postsCollection } from "../../../db/collections";
 import { ObjectId, Sort } from "mongodb";
-import { PaginationParams } from "../../core";
+import { PaginationParams } from "../../../core";
 
 interface PostRepository {
   getAllPosts: (params: PaginationParams) => Promise<PostWithMongoId[]>;

@@ -1,7 +1,7 @@
 import { NextFunction, Request, Response } from "express";
 
 export const authMiddleware = (
-  req: Request,
+  req: Request<any, any, any, any>,
   res: Response,
   next: NextFunction,
 ) => {
@@ -15,7 +15,7 @@ export const authMiddleware = (
 
   const [authType, token] = auth.split(" ");
   if (authType !== "Basic") {
-    console.log(req.path, 'rejected by authMiddleware')
+    console.log(req.path, "rejected by authMiddleware");
     res.status(401).send("Unauthorized");
     return;
   }

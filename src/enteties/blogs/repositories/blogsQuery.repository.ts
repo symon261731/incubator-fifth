@@ -23,7 +23,6 @@ export const blogsQueryRepository: Repository = {
   getBlogById: async (id: string) => {
     try {
       const blog = await blogsCollection.findOne({ _id: new ObjectId(id) });
-
       return blog;
     } catch (error) {
       console.error(error);

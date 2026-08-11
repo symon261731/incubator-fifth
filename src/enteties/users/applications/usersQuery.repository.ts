@@ -7,6 +7,9 @@ interface UsersQueryRepository {
   getAllUsers: (params: GetUserParams) => Promise<UserWithMongoId[]>;
   getUserByEmail: (email: string) => Promise<UserWithMongoId | null>;
   getUserByLogin: (login: string) => Promise<UserWithMongoId | null>;
+  getUserByLoginOrEmail: (
+    loginOrEmail: string,
+  ) => Promise<UserWithMongoId | null>;
 }
 
 export const usersQueryRepository: UsersQueryRepository = {
@@ -18,6 +21,13 @@ export const usersQueryRepository: UsersQueryRepository = {
   getUserByLogin: async (login) => {
     const user = await usersCollection.findOne({ login });
 
+    return user;
+  },
+
+  getUserByLoginOrEmail: async (loginOrEmail) => {
+    const user = await usersCollection.findOne({
+      $or: [{ login: loginOrEmail }, { email: loginOrEmail }],
+    });
     return user;
   },
 

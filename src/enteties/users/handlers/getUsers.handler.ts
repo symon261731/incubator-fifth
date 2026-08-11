@@ -1,6 +1,6 @@
 import { Request, Response } from "express";
 import { GetUserParams } from "../types/input";
-import { usersQueryRepository } from "../repositories/usersQuery.repository";
+import { usersQueryRepository } from "../applications/usersQuery.repository";
 import { mapToPaginatedOutput } from "../../../helpers/paginateData";
 import { mapMongoUser } from "../helpers/mapMongoUser";
 import { GetUsersOutput } from "../types/output";
